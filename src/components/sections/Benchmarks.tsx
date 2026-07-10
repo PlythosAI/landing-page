@@ -37,6 +37,7 @@ export default function Benchmarks() {
       <div className="max-w-content mx-auto">
         <FadeIn>
           <SectionHeading
+            kicker="Benchmarks"
             title="Outperforming Humans and GPT-5"
             subtitle="In standard negotiation benchmarks, PlythosAI achieves an 81% win rate — dramatically outperforming both human negotiators and frontier language models."
           />

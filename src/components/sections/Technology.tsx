@@ -30,6 +30,7 @@ export default function HowItWorks() {
       <div className="max-w-content mx-auto">
         <FadeIn>
           <SectionHeading
+            kicker="Under the Hood"
             title="The Technology"
             subtitle="Three capabilities that separate strategic AI from conversational AI."
           />

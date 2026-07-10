@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Request early access or get a quote for PlythosAI — our team will scope a pilot in under a week.",
+    "Book a demo or start a pilot with PlythosAI — our team will scope a pilot in under a week.",
 };
 
 export default function ContactPage() {

@@ -12,7 +12,7 @@ const Header = () => {
           </span>
         </div>
         <div className="flex items-center gap-6">
-          <CtaButton type="quote">Get a Quote</CtaButton>
+          <CtaButton type="quote">Start a Pilot</CtaButton>
         </div>
       </div>
     </header>

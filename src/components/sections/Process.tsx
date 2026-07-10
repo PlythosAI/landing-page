@@ -1,43 +1,43 @@
 import {
-  ClipboardList,
-  Settings2,
-  Link2,
-  GraduationCap,
-  BarChart3,
+  Gauge,
+  SlidersHorizontal,
+  MessagesSquare,
+  Handshake,
+  TrendingUp,
 } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import FadeIn from "@/components/ui/FadeIn";
 
 const steps = [
   {
-    title: "Initial Consultation",
+    title: "Baseline",
     description:
-      "We start with a deep dive into your business goals, communication challenges, and existing workflows to identify key areas for improvement.",
-    icon: <ClipboardList size={24} />,
+      "We measure how your deals close today — win rates, realized prices — so there's a clean number to beat and to hold us to.",
+    icon: <Gauge size={24} />,
   },
   {
-    title: "Model Customization",
+    title: "Your Floor, Your Comps",
     description:
-      "We customize and fine-tune the PlythosAI model, incorporating your playbooks, data, and communication style to create a bespoke solution.",
-    icon: <Settings2 size={24} />,
+      "You set the floor on every item and the comps it values against. It never goes below your floor, and valuations are yours to review before anything ships.",
+    icon: <SlidersHorizontal size={24} />,
   },
   {
-    title: "System Integration",
+    title: "Plug Into Your Chat",
     description:
-      "We seamlessly integrate PlythosAI with your existing systems, such as CRM, helpdesk, or communication platforms, ensuring a smooth workflow.",
-    icon: <Link2 size={24} />,
+      "It runs inside the chat you already use — Tidio or any existing tool — or we stand one up for you. Nothing changes about how buyers reach you.",
+    icon: <MessagesSquare size={24} />,
   },
   {
-    title: "Team Onboarding & Training",
+    title: "Negotiate & Escalate",
     description:
-      "We provide comprehensive onboarding and training to ensure your team can leverage the full power of PlythosAI from day one.",
-    icon: <GraduationCap size={24} />,
+      "It works offers 24/7 within your limits, and routes anything high-value, unusual, or out-of-policy straight to your team.",
+    icon: <Handshake size={24} />,
   },
   {
-    title: "Performance Monitoring",
+    title: "Proven Uplift",
     description:
-      "We continuously monitor performance, providing insights and reports to track ROI and identify new opportunities for optimization.",
-    icon: <BarChart3 size={24} />,
+      "We report the money won above your baseline, measured cleanly — the number you're billed on and the proof you can stand behind.",
+    icon: <TrendingUp size={24} />,
   },
 ];
 
@@ -47,8 +47,9 @@ export default function Process() {
       <div className="max-w-content mx-auto">
         <FadeIn>
           <SectionHeading
-            title="The Process"
-            subtitle="Our streamlined process ensures a seamless integration of PlythosAI into your existing workflows, delivering value from day one."
+            kicker="The Process"
+            title="How a Pilot Works"
+            subtitle="A pilot built to remove your risk: we plug in where you already work, stay inside your limits, and prove the lift against your own numbers."
           />
         </FadeIn>
 

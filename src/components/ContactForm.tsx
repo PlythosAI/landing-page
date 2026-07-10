@@ -8,8 +8,8 @@ const CONTACT_EMAIL = "laurentiu@plythosai.com";
 type Intent = "early-access" | "quote";
 
 const INTENT_LABEL: Record<Intent, string> = {
-  "early-access": "Early Access Request",
-  quote: "Quote Request",
+  "early-access": "Demo Request",
+  quote: "Pilot Request",
 };
 
 function normalizeIntent(value: string | null): Intent {
@@ -118,8 +118,8 @@ export default function ContactForm() {
           onChange={(e) => setIntent(e.target.value as Intent)}
           className={inputClass}
         >
-          <option value="early-access">Early Access</option>
-          <option value="quote">A Quote</option>
+          <option value="early-access">A Demo</option>
+          <option value="quote">A Pilot</option>
         </select>
       </div>
 
@@ -179,7 +179,7 @@ export default function ContactForm() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           className={`${inputClass} resize-y`}
-          placeholder="Tell us about the deal you want to close."
+          placeholder="Tell us what you sell and how you negotiate it today."
         />
       </div>
 

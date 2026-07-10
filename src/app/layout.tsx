@@ -17,44 +17,44 @@ const geistMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "PlythosAI — Negotiation AI",
+    default: "PlythosAI — AI That Runs Your Negotiations",
     template: "%s | PlythosAI",
   },
   description:
-    "PlythosAI is an AI-powered negotiation platform that helps businesses close better deals, faster. Backed by research and built for enterprise.",
+    "AI that runs your negotiations — buying, selling, or brokering the spread. It works your offers 24/7 inside the limits you set and escalates the unusual. Research-backed.",
   keywords: [
     "negotiation AI",
-    "AI negotiation platform",
-    "deal intelligence",
-    "enterprise AI",
-    "contract negotiation",
+    "automated negotiation",
+    "AI negotiation agent",
+    "marketplace negotiation",
+    "reseller negotiation tools",
     "PlythosAI",
   ],
   authors: [{ name: "PlythosAI" }],
   creator: "PlythosAI",
-  metadataBase: new URL("https://plythos.ai"),
+  metadataBase: new URL("https://plythosai.com"),
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://plythos.ai",
+    url: "https://plythosai.com",
     siteName: "PlythosAI",
-    title: "PlythosAI — Negotiation AI",
+    title: "PlythosAI — AI That Runs Your Negotiations",
     description:
-      "AI-powered negotiation platform that helps businesses close better deals, faster.",
+      "Automate the back-and-forth on deals where price is settled one counterparty at a time. 24/7, within your limits, measured against your own baseline.",
     images: [
       {
         url: "/og-image.png",
         width: 1366,
         height: 768,
-        alt: "PlythosAI — Negotiation AI",
+        alt: "PlythosAI — AI That Runs Your Negotiations",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PlythosAI — Negotiation AI",
+    title: "PlythosAI — AI That Runs Your Negotiations",
     description:
-      "AI-powered negotiation platform that helps businesses close better deals, faster.",
+      "Automate the back-and-forth on deals where price is settled one counterparty at a time. 24/7, within your limits, measured against your own baseline.",
     images: ["/og-image.png"],
     creator: "@plythosai",
   },

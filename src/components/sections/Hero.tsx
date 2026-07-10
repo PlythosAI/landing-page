@@ -9,13 +9,16 @@ export default function Hero() {
           <span className="text-amber-400">
             Negotiates.
           </span>{" "}
-          Unlocking new value.
+          So you don&apos;t do it by hand.
         </h1>
         <p className="text-sm md:text-base text-zinc-400 max-w-2xl mb-8 leading-relaxed">
-          Strategic AI that finds the deals others miss.
+          On deals where price is worked out one counterparty at a time — you
+          buying, you selling, or you in the middle on the spread — PlythosAI
+          runs the back-and-forth 24/7, inside the limits you set, and escalates
+          the unusual.
         </p>
         <div className="flex flex-wrap gap-3">
-          <CtaButton type="early-access">Request Early Access</CtaButton>
+          <CtaButton type="early-access">Book a Demo</CtaButton>
         </div>
       </div>
     </section>
