@@ -16,11 +16,10 @@ body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
-#top { --bg: #F7F7F5; --ink: #0D0D0F; --mute: #5B5B60; --dim: #66666B; --rule: rgba(13, 13, 15, 0.12); }
-#top[data-theme="Dark"] { --bg: #0C0C0B; --ink: #EDEDEA; --mute: #A4A4A0; --dim: #8E8E8A; --rule: rgba(237, 237, 234, 0.14); }
+#top { --bg: #F7F7F5; --ink: #0D0D0F; --mute: #5B5B60; --dim: #66666B; --ai: #76767B; --rule: rgba(13, 13, 15, 0.12); }
+#top[data-theme="Dark"] { --bg: #0C0C0B; --ink: #EDEDEA; --mute: #A4A4A0; --dim: #8E8E8A; --ai: #8E8E8A; --rule: rgba(237, 237, 234, 0.14); }
 html:has(#top[data-theme="Dark"]) { color-scheme: dark; }
 body:has(#top[data-theme="Dark"]) { background: #0C0C0B; }
-#top[data-theme="Dark"] img.mark { filter: invert(1); }
 a { color: var(--ink, #0D0D0F); text-decoration: none; transition: color 0.2s ease; }
 a:hover { color: var(--mute, #5B5B60); }
 a.q { color: var(--mute, #5B5B60); }
@@ -77,24 +76,43 @@ a:focus-visible { outline: 1px solid var(--ink, #0D0D0F); outline-offset: 4px; }
   gap: 16px;
   height: 88px;
 }
+/* Lockup per the brand spec, sized in em from here: 14px, scaling down on phones narrower than ~390px. */
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 1.22em; /* 1.3em from the tree to the P's ink, less the P's side bearing */
   min-height: 44px;
-  font-size: 17px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-size: clamp(11.5px, 3.6vw, 14px);
 }
+/* Tree 1.84x the cap height, sitting a touch below centre so its branches, not its box, centre on the capitals. */
 .mark {
   display: block;
-  width: 26px;
-  height: 26px;
-  object-fit: contain;
+  flex: none;
+  position: relative;
+  top: 0.085em;
+  width: 1.2867em;
+  height: 1.325em;
 }
+/* Wordmark: Geist Mono Medium, all caps, tracked 0.42em, spaced by eye: L and Y pulled in, H-O opened. */
+.wordmark {
+  font-family: var(--mono);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  margin-right: -0.42em; /* no tracking after the last letter */
+}
+.wm-l { letter-spacing: 0.264em; }
+.wm-y { letter-spacing: 0.345em; }
+.wm-h { letter-spacing: 0.47em; }
+.wm-ai { color: var(--ai, #76767B); }
 .nav-links {
   display: flex;
   gap: 32px;
+}
+@media (max-width: 350px) {
+  .nav-links { gap: 20px; }
 }
 .q {
   display: inline-flex;

@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import ContactButton from "@/components/ContactButton";
+import TreeMark from "@/components/TreeMark";
 import { FIELD_SETTINGS, FieldController } from "@/lib/field/engine";
 
 type Reveal = ReadonlyArray<"in" | "wait">;
@@ -40,16 +40,10 @@ export default function Landing({ year }: { year: number }) {
         <div className="hero-inner">
           <nav aria-label="Primary" className="nav">
             <a href="#top" className="brand">
-              <Image
-                className="mark"
-                src="/mark.png"
-                alt=""
-                width={26}
-                height={26}
-                loading="eager"
-                unoptimized
-              />
-              PlythosAI
+              <TreeMark className="mark" />
+              <span className="wordmark">
+                P<span className="wm-l">l</span><span className="wm-y">y</span>t<span className="wm-h">h</span>os<span className="wm-ai">AI</span>
+              </span>
             </a>
             <div className="nav-links">
               <a className="q" href="#research">
