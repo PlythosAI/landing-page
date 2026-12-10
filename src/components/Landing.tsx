@@ -119,7 +119,7 @@ export default function Landing({ year }: { year: number }) {
             Research
           </h2>
           <div className="row-main row-stack">
-            <a href="https://neurips.cc/virtual/2026/175370" className="paper">
+            <a href="https://arxiv.org/abs/2612.13673" className="paper">
               Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation
               of Strategic Dialogue
               <svg aria-hidden="true" width="11" height="11" viewBox="0 0 11 11">
