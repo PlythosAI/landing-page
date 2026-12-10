@@ -48,10 +48,10 @@ export const metadata: Metadata = {
     description,
     images: [
       {
-        url: "/og-image.png",
-        width: 1366,
-        height: 768,
-        alt: "PlythosAI",
+        url: "/og-image-v2.png",
+        width: 1200,
+        height: 630,
+        alt: "PlythosAI: We build AI agents that negotiate better deals, and the tools to measure their edge.",
       },
     ],
   },
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "PlythosAI",
     description,
-    images: ["/og-image.png"],
+    images: ["/og-image-v2.png"],
     creator: "@plythosai",
   },
   robots: {
